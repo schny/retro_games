@@ -1,0 +1,300 @@
+:super_mario_bros rdf:type :Game ;
+                rdfs:label "Super Mario Bros" ;
+                :year "1983"^^xsd:gYear ;
+                :platform :nes ;
+                :publisher :nintendo .
+
+:super_mario_bros_2 rdf:type :Game ;
+                rdfs:label "Super Mario Bros 2" ;
+                :year "1988"^^xsd:gYear ;
+                :platform :nes ;
+                :publisher :nintendo .
+
+:super_mario_bros_3 rdf:type :Game ;
+                rdfs:label "Super Mario Bros 3" ;
+                :year "1988"^^xsd:gYear ;
+                :platform :nes ;
+                :publisher :nintendo .
+
+:super_mario_world rdf:type :Game ;
+                rdfs:label "Super Mario World" ;
+                :year "1990"^^xsd:gYear ;
+                :platform :nes ;
+                :publisher :nintendo .
+
+:final_fantasy rdf:type :Game ;
+                rdfs:label "Final Fantasy" ;
+                :year "1987"^^xsd:gYear ;
+                :platform :nes ;
+                :publisher :squaresoft .
+
+:final_fantasy_2 rdf:type :Game ;
+                rdfs:label "Final Fantasy II" ;
+                :year "1988"^^xsd:gYear ;
+                :platform :famicon ;
+                :publisher :squaresoft .
+
+:final_fantasy_3 rdf:type :Game ;
+                rdfs:label "Final Fantasy III" ;
+                :year "1990"^^xsd:gYear ;
+                :platform :famicon ;
+                :publisher :squaresoft .
+
+:final_fantasy_4 rdf:type :Game ;
+                rdfs:label "Final Fantasy IV" ;
+                :year "1991"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :squaresoft .
+
+:final_fantasy_5 rdf:type :Game ;
+                rdfs:label "Final Fantasy V" ;
+                :year "1992"^^xsd:gYear ;
+                :platform :super_famicon ;
+                :publisher :squaresoft .
+
+:final_fantasy_6 rdf:type :Game ;
+                rdfs:label "Final Fantasy VI" ;
+                :year "1994"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :squaresoft .
+
+:final_fantasy_7 rdf:type :Game ;
+                rdfs:label "Final Fantasy VII" ;
+                :year "1997"^^xsd:gYear ;
+                :platform :playstation ;
+                :publisher :squaresoft .
+
+:final_fantasy_8 rdf:type :Game ;
+                rdfs:label "Final Fantasy VIII" ;
+                :year "1999"^^xsd:gYear ;
+                :platform :playstation ;
+                :publisher :squaresoft .
+
+:final_fantasy_9 rdf:type :Game ;
+                rdfs:label "Final Fantasy IX" ;
+                :year "2000"^^xsd:gYear ;
+                :platform :playstation ;
+                :publisher :squaresoft .
+
+:chrono_trigger rdf:type :Game ;
+                rdfs:label "Chrono Trigger" ;
+                :year "1995"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :squaresoft .
+
+:secret_of_mana rdf:type :Game ;
+                rdfs:label "Secret of Mana" ;
+                :year "1993"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :squaresoft .
+
+:legend_of_zelda rdf:type :Game ;
+                rdfs:label "The Legend of Zelda" ;
+                :year "1986"^^xsd:gYear ;
+                :platform :nes ;
+                :publisher :nintendo .
+
+:zelda_2_adventures_of_link rdf:type :Game ;
+                rdfs:label "Zelda 2: Adventures of Link" ;
+                :year "1987"^^xsd:gYear ;
+                :platform :nes ;
+                :publisher :nintendo .
+
+:legend_of_zelda_a_link_to_the_past rdf:type :Game ;
+                rdfs:label "The Legend of Zelda: A Link to the Past" ;
+                :year "1991"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :nintendo .
+
+:metroid rdf:type :Game ;
+                rdfs:label "Metroid" ;
+                :year "1987"^^xsd:gYear ;
+                :platform :nes ;
+                :publisher :nintendo .
+
+:metroid_2_return_of_samus rdf:type :Game ;
+                rdfs:label "Metroid II: Return of Samus" ;
+                :year "1991"^^xsd:gYear ;
+                :platform :nes ;
+                :publisher :nintendo .
+
+:super_metroid rdf:type :Game ;
+                rdfs:label "Super Metroid" ;
+                :year "1994"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :nintendo .
+
+:mortal_kombat rdf:type :Game ;
+                rdfs:label "Mortal Kombat" ;
+                :year "1992"^^xsd:gYear ;
+                :platform :arcade ;
+                :publisher :midway .
+
+:mortal_kombat_2 rdf:type :Game ;
+                rdfs:label "Mortal Kombat II" ;
+                :year "1993"^^xsd:gYear ;
+                :platform :arcade ;
+                :publisher :midway .
+
+:mortal_kombat_3 rdf:type :Game ;
+                rdfs:label "Mortal Kombat III" ;
+                :year "1995"^^xsd:gYear ;
+                :platform :arcade ;
+                :publisher :midway .
+
+:street_fighter rdf:type :Game ;
+                rdfs:label "Street Fighter" ;
+                :year "1987"^^xsd:gYear ;
+                :platform :arcade ;
+                :publisher :capcom .
+
+:street_fighter_2 rdf:type :Game ;
+                rdfs:label "Street Fighter II" ;
+                :year "1991"^^xsd:gYear ;
+                :platform :arcade ;
+                :publisher :capcom .
+
+:street_fighter_2_turbo rdf:type :Game ;
+                rdfs:label "Street Fighter II Turbo" ;
+                :year "1993"^^xsd:gYear ;
+                :platform :arcade ;
+                :publisher :capcom .
+
+:f_zero rdf:type :Game ;
+                rdfs:label "F-Zero" ;
+                :year "1990"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :nintendo .
+
+:sonic_the_hedgehog rdf:type :Game ;
+                rdfs:label "Sonic the Hedgehog" ;
+                :year "1991"^^xsd:gYear ;
+                :platform :genesis ;
+                :publisher :sega .
+
+:sonic_the_hedgehog_2 rdf:type :Game ;
+                rdfs:label "Sonic the Hedgehog 2" ;
+                :year "1992"^^xsd:gYear ;
+                :platform :genesis ;
+                :publisher :sega .
+
+:sonic_the_hedgehog_3 rdf:type :Game ;
+                rdfs:label "Sonic the Hedgehog 3" ;
+                :year "1994"^^xsd:gYear ;
+                :platform :genesis ;
+                :publisher :sega .
+
+:star_fox rdf:type :Game ;
+                rdfs:label "Star Fox" ;
+                :year "1993"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :nintendo .
+
+:doom rdf:type :Game ;
+                rdfs:label "Doom" ;
+                :year "1993"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :id_software .
+
+:myst rdf:type :Game ;
+                rdfs:label "Myst" ;
+                :year "1993"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :broderbund .
+
+:half_life rdf:type :Game ;
+                rdfs:label "Half Life" ;
+                :year "1998"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :valve .
+
+:half_life_2 rdf:type :Game ;
+                rdfs:label "Half Life 2" ;
+                :year "2004"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :valve .
+
+:metal_gear_solid rdf:type :Game ;
+                rdfs:label "Metal Gear Solid" ;
+                :year "1998"^^xsd:gYear ;
+                :platform :playstation ;
+                :publisher :konami .
+
+:starcraft rdf:type :Game ;
+                rdfs:label "Starcraft" ;
+                :year "1998"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :blizzard .
+
+:resident_evil rdf:type :Game ;
+                rdfs:label "Resident Evil" ;
+                :year "1993"^^xsd:gYear ;
+                :platform :playstation ;
+                :publisher :capcom .
+
+:resident_evil_2 rdf:type :Game ;
+                rdfs:label "Resident Evil 2" ;
+                :year "1998"^^xsd:gYear ;
+                :platform :playstation ;
+                :publisher :capcom .
+
+:unreal rdf:type :Game ;
+                rdfs:label "Unreal" ;
+                :year "1998"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :gt_interactive .
+
+:warcraft_orcs_and_humans rdf:type :Game ;
+                rdfs:label "Warcraft: Orcs and Humans" ;
+                :year "1994"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :blizzard .
+
+:warcraft_2_tides_of_darkness rdf:type :Game ;
+                rdfs:label "Warcraft 2: Tides of Darkness" ;
+                :year "1995"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :blizzard .
+
+:diablo_2 rdf:type :Game ;
+                rdfs:label "Diablo 2" ;
+                :year "2000"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :blizzard .
+
+:diablo rdf:type :Game ;
+                rdfs:label "Diablo" ;
+                :year "1996"^^xsd:gYear ;
+                :platform :pc ;
+                :publisher :blizzard .
+
+:donkey_kong_country rdf:type :Game ;
+                rdfs:label "Donkey Kong Country" ;
+                :year "1994"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :rare .
+
+:donkey_kong_country_2_diddys_kong_quest rdf:type :Game ;
+                rdfs:label "Donkey Kong Country 2: Diddy's Kong Quest" ;
+                :year "1995"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :rare .
+
+:contr_3_alien_wars rdf:type :Game ;
+                rdfs:label "Contra III: The Alien Wars" ;
+                :year "1992"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :konami .
+
+:super_mario_kart rdf:type :Game ;
+                rdfs:label "Super Mario Kart" ;
+                :year "1992"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :nintendo .
+
+:kirby_super_star rdf:type :Game ;
+                rdfs:label "Kirby Super Star" ;
+                :year "1996"^^xsd:gYear ;
+                :platform :snes ;
+                :publisher :nintendo .
+
